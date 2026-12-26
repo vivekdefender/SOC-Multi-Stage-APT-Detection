@@ -16,7 +16,8 @@ All steps were done safely on an isolated Host-Only network (`192.168.56.0/24`) 
 
 *(All VMs use Adapter 1 as NAT for setup/updates and Adapter 2 as Host-Only for the lab network.)*
 
-![Lab Environment](screenshots/01-Lab-Environment-Overview_2.jpg)
+![Lab Environment](screenshots/01-Lab-Environment-Overview.png)
+
 
 
 ---
